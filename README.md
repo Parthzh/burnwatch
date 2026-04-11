@@ -1,7 +1,7 @@
 # BurnWatch 🔥
 
 **BurnWatch** is a personalized burnout prevention engine designed to help users monitor mental and physical strain. By combining clinical assessments with daily biometric and lifestyle logging, it provides a data-driven "BurnScore" and visualizes burnout trends.
-
+ 
 ---
 
 ##  Features
